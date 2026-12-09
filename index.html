@@ -8,205 +8,202 @@
 <meta property="og:title" content="ASYL Credit — демонстрационный проект">
 <meta property="og:description" content="Демонстрационный сайт ТОО «Микрофинансовая организация ASYL Credit», Алматы.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0E2A5C">
+<meta name="theme-color" content="#0A0907">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <div class="demo-bar" role="note">
   <span data-kz="Демо-жоба. Нақты несиелер берілмейді, қаржылық қызметтер көрсетілмейді. Микроқаржылық қызметке лицензия әлі алынған жоқ. Форма деректерді жинамайды және сақтамайды.">Демо-проект. Реальные кредиты не выдаются, финансовые услуги не оказываются. Лицензия на микрофинансовую деятельность ещё не получена. Форма не собирает и не хранит данные.</span>
 </div>
 
-<header class="site-header" id="top">
-  <div class="wrap header-row">
-    <a class="brand" href="#top" aria-label="ASYL Credit">
-      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-        <rect x="2" y="2" width="36" height="36" rx="10" fill="#0E2A5C"/>
-        <path d="M20 7 33 20 20 33 7 20Z" fill="none" stroke="#C8963E" stroke-width="1.6"/>
-        <path d="M20 13 27 20 20 27 13 20Z" fill="#C8963E"/>
-      </svg>
-      <span class="brand-text">ASYL <em>Credit</em></span>
-    </a>
+<div class="bg-fx" aria-hidden="true">
+  <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+  <i class="lattice"></i>
+</div>
 
-    <nav class="nav" id="nav" aria-label="Основная навигация">
-      <a href="#name" data-kz="Атау">Имя</a>
-      <a href="#values" data-kz="Құндылықтар">Ценности</a>
-      <a href="#process" data-kz="Процесс">Процесс</a>
-      <a href="#faq" data-kz="Сұрақтар">Вопросы</a>
-      <a href="#contact" data-kz="Байланыс">Контакты</a>
-    </nav>
-
-    <div class="header-tools">
-      <div class="lang" role="group" aria-label="Язык / Тіл">
-        <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
-        <button type="button" class="lang-btn" data-lang="kz">KZ</button>
-      </div>
-      <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
-    </div>
+<!-- desktop side rail -->
+<aside class="rail" aria-label="Навигация">
+  <a class="rail-brand" href="#top" aria-label="ASYL Credit">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <defs><linearGradient id="rb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7DFA5"/><stop offset="1" stop-color="#FF9F43"/></linearGradient></defs>
+      <path d="M20 3 37 20 20 37 3 20Z" fill="none" stroke="url(#rb)" stroke-width="1.8"/>
+      <path d="M20 11 29 20 20 29 11 20Z" fill="url(#rb)"/>
+    </svg>
+  </a>
+  <nav class="rail-nav" id="railnav">
+    <a href="#name" class="rl"><i></i><span data-kz="Атау">Имя</span></a>
+    <a href="#values" class="rl"><i></i><span data-kz="Құндылықтар">Ценности</span></a>
+    <a href="#process" class="rl"><i></i><span data-kz="Процесс">Процесс</span></a>
+    <a href="#faq" class="rl"><i></i><span data-kz="Сұрақтар">Вопросы</span></a>
+    <a href="#contact" class="rl"><i></i><span data-kz="Байланыс">Контакты</span></a>
+  </nav>
+  <div class="lang lang--rail" role="group" aria-label="Язык / Тіл">
+    <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+    <button type="button" class="lang-btn" data-lang="kz">KZ</button>
   </div>
+</aside>
+
+<!-- mobile top bar -->
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="ASYL Credit">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7DFA5"/><stop offset="1" stop-color="#FF9F43"/></linearGradient></defs><path d="M20 3 37 20 20 37 3 20Z" fill="none" stroke="url(#tb)" stroke-width="1.8"/><path d="M20 11 29 20 20 29 11 20Z" fill="url(#tb)"/></svg>
+    <span>ASYL<b>Credit</b></span>
+  </a>
+  <div class="tb-tools">
+    <div class="lang" role="group" aria-label="Язык / Тіл">
+      <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+      <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <nav class="tb-nav" id="nav">
+    <a href="#name" data-kz="Атау">Имя</a>
+    <a href="#values" data-kz="Құндылықтар">Ценности</a>
+    <a href="#process" data-kz="Процесс">Процесс</a>
+    <a href="#faq" data-kz="Сұрақтар">Вопросы</a>
+    <a href="#contact" data-kz="Байланыс">Контакты</a>
+  </nav>
 </header>
 
 <main>
 
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" data-kz="Микроқаржы ұйымы · Алматы">Микрофинансовая организация · Алматы</p>
-      <h1 data-kz="Әрбір шешімде — <em>құндылық</em>">Ценность — <em>в каждом решении</em></h1>
-      <p class="lead" data-kz="ASYL Credit — Алматыдағы микроқаржы ұйымының демонстрациялық сайт жобасы. Несиелер берілмейді, микроқаржылық қызметке лицензия әлі алынған жоқ. Беттегі барлық деректер интерфейсті көрсету үшін ғана келтірілген.">ASYL Credit — демонстрационный проект сайта микрофинансовой организации из Алматы. Кредиты не выдаются, лицензия на микрофинансовую деятельность ещё не получена. Все данные на странице приведены только для демонстрации интерфейса.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact" data-kz="Байланысу">Связаться</a>
-        <a class="btn btn-ghost" href="#name" data-kz="Жоба туралы">О проекте</a>
-      </div>
-      <dl class="facts">
-        <div><dt>2026</dt><dd data-kz="құрылған жылы">год основания</dd></div>
-        <div><dt data-kz="Алматы">Алматы</dt><dd data-kz="Медеу ауданы">Медеуский район</dd></div>
-        <div><dt data-kz="ЖШС">ТОО</dt><dd data-kz="ұйымдық-құқықтық нысаны">форма организации</dd></div>
-      </dl>
+<section class="hero" id="top">
+  <div class="ring" id="ring" aria-hidden="true">
+    <svg viewBox="-200 -200 400 400">
+      <defs>
+        <linearGradient id="rg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#F7DFA5"/><stop offset="1" stop-color="#FF9F43"/></linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#rg)" stroke-width="1">
+        <g class="spin-rev" opacity=".8"><circle r="190"/><circle r="170" stroke-dasharray="2 7"/></g>
+        <g class="spin-slow">
+          <rect x="-132" y="-132" width="264" height="264"/>
+          <rect x="-132" y="-132" width="264" height="264" transform="rotate(45)"/>
+          <rect x="-132" y="-132" width="264" height="264" transform="rotate(22.5)" opacity=".45"/>
+          <rect x="-132" y="-132" width="264" height="264" transform="rotate(67.5)" opacity=".45"/>
+        </g>
+        <g class="spin-rev"><circle r="100"/><circle r="78" stroke-dasharray="3 6"/></g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-center">
+    <p class="chip"><i class="pulse"></i><span data-kz="Демо-режим · лицензия алынбаған">Демо-режим · лицензия не получена</span></p>
+    <h1 data-kz="Әрбір шешімде — <span class='grad'>құндылық</span>">Ценность — <span class="grad">в каждом решении</span></h1>
+    <p class="lead" data-kz="ASYL Credit — Алматыдағы микроқаржы ұйымының демонстрациялық сайт жобасы. Несиелер берілмейді, микроқаржылық қызметке лицензия әлі алынған жоқ. Беттегі барлық деректер интерфейсті көрсету үшін ғана келтірілген.">ASYL Credit — демонстрационный проект сайта микрофинансовой организации из Алматы. Кредиты не выдаются, лицензия на микрофинансовую деятельность ещё не получена. Все данные на странице приведены только для демонстрации интерфейса.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#contact" data-kz="Байланысу">Связаться</a>
+      <a class="btn btn-line" href="#name" data-kz="Жоба туралы">О проекте</a>
     </div>
 
-    <div class="hero-art" aria-hidden="true">
-      <div class="art-panel">
-        <svg class="ornament" viewBox="-200 -200 400 400">
-          <defs>
-            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0" stop-color="#E8CF9B"/><stop offset="1" stop-color="#C8963E"/>
-            </linearGradient>
-          </defs>
-          <g fill="none" stroke="url(#g)" stroke-width="1.4">
-            <g class="spin-slow">
-              <rect x="-150" y="-150" width="300" height="300"/>
-              <rect x="-150" y="-150" width="300" height="300" transform="rotate(45)"/>
-              <rect x="-150" y="-150" width="300" height="300" transform="rotate(22.5)" opacity=".55"/>
-              <rect x="-150" y="-150" width="300" height="300" transform="rotate(67.5)" opacity=".55"/>
-            </g>
-            <g class="spin-rev">
-              <circle r="120"/><circle r="96" stroke-dasharray="3 7"/>
-              <rect x="-70" y="-70" width="140" height="140" transform="rotate(45)"/>
-              <rect x="-70" y="-70" width="140" height="140"/>
-            </g>
-            <circle r="46" stroke-width="1.8"/>
-          </g>
-          <path d="M0 -30 30 0 0 30 -30 0Z" fill="url(#g)"/>
-          <path d="M0 -14 14 0 0 14 -14 0Z" fill="#0E2A5C"/>
-        </svg>
-      </div>
-      <div class="art-card">
-        <span class="dot"></span>
-        <div>
-          <b data-kz="Жоба мәртебесі">Статус проекта</b>
-          <small data-kz="Демонстрациялық режим · лицензия алынбаған">Демонстрационный режим · лицензия не получена</small>
-        </div>
-      </div>
-    </div>
+    <span class="fchip c1" aria-hidden="true" data-kz="Ашықтық">Прозрачность</span>
+    <span class="fchip c2" aria-hidden="true" data-kz="Құрмет">Уважение</span>
+    <span class="fchip c3" aria-hidden="true" data-kz="Жауапкершілік">Ответственность</span>
+    <span class="fchip c4" aria-hidden="true" data-kz="Жақындық">Близость</span>
   </div>
-  <div class="pattern-band" aria-hidden="true"></div>
+
+  <dl class="hero-foot">
+    <div><dt>2026</dt><dd data-kz="құрылған жылы">год основания</dd></div>
+    <div><dt data-kz="Алматы">Алматы</dt><dd data-kz="Медеу ауданы">Медеуский район</dd></div>
+    <div><dt data-kz="ЖШС">ТОО</dt><dd data-kz="ұйымдық-құқықтық нысаны">форма организации</dd></div>
+  </dl>
 </section>
 
 <!-- NAME -->
-<section class="section name" id="name">
-  <div class="wrap name-grid">
-    <div class="name-big reveal" aria-hidden="true">
-      <span>Асыл</span>
-    </div>
-    <div class="reveal">
-      <p class="eyebrow" data-kz="Атаудың мағынасы">Значение имени</p>
-      <h2 data-kz="Асыл — қымбат, құнды">Асыл — значит ценный</h2>
-      <p data-kz="Қазақ тілінде «асыл» сөзі «құнды, қадірлі» дегенді білдіреді. Біз бұл атауды бағдар ретінде таңдадық: қаржылық қызмет түсінікті, адал және адамды құрметтейтін болуы керек — адамдар арасындағы қымбат қарым-қатынас сияқты.">В казахском языке слово «асыл» означает «ценный, благородный». Мы выбрали его как ориентир: финансовая услуга должна быть понятной, честной и уважительной к человеку — так, как ценны добрые отношения между людьми.</p>
-      <p data-kz="Бұл сайт — компанияның болашақ қызметтерін қалай түсіндіретінін және көрсететінін бейнелейтін көрнекі үлгі. Қызметтер лицензия алынғаннан кейін ғана ұсынылады.">Этот сайт — наглядный образец того, как компания будет объяснять и показывать свои будущие сервисы. Услуги станут доступны только после получения лицензии.</p>
+<section class="section" id="name">
+  <div class="wrap">
+    <div class="name-card glass reveal">
+      <span class="watermark" aria-hidden="true">АСЫЛ</span>
+      <div class="name-inner">
+        <p class="tag" data-kz="Атаудың мағынасы">Значение имени</p>
+        <h2 data-kz="Асыл — қымбат, құнды">Асыл — значит ценный</h2>
+        <div class="dict">
+          <span class="dict-word">асыл</span>
+          <span class="dict-pos" data-kz="сын есім · қазақ тілі">прил. · казахский язык</span>
+          <span class="dict-def" data-kz="құнды, қымбат, асыл тұқымды">ценный, драгоценный, благородный</span>
+        </div>
+        <p data-kz="Біз бұл атауды бағдар ретінде таңдадық: қаржылық қызмет түсінікті, адал және адамды құрметтейтін болуы керек — адамдар арасындағы қымбат қарым-қатынас сияқты.">Мы выбрали это имя как ориентир: финансовая услуга должна быть понятной, честной и уважительной к человеку — так, как ценны добрые отношения между людьми.</p>
+        <p data-kz="Бұл сайт — компанияның болашақ қызметтерін қалай түсіндіретінін және көрсететінін бейнелейтін көрнекі үлгі. Қызметтер лицензия алынғаннан кейін ғана ұсынылады.">Этот сайт — наглядный образец того, как компания будет объяснять и показывать свои будущие сервисы. Услуги станут доступны только после получения лицензии.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- VALUES -->
-<section class="section values" id="values">
+<!-- VALUES : expanding panels -->
+<section class="section" id="values">
   <div class="wrap">
-    <header class="section-head reveal">
-      <p class="eyebrow" data-kz="Біздің принциптер">Наши принципы</p>
+    <header class="head reveal">
+      <p class="tag" data-kz="Біздің принциптер">Наши принципы</p>
       <h2 data-kz="Төрт тірек, төрт уәде">Четыре опоры, на которых строится компания</h2>
     </header>
-    <div class="values-grid">
-      <article class="value reveal">
-        <span class="num">01</span>
-        <h3 data-kz="Ашықтық">Прозрачность</h3>
-        <p data-kz="Қол қоюға дейін түсінікті шарттар">Условия, понятные до подписания, без мелкого шрифта.</p>
+    <div class="panels reveal" id="panels">
+      <article class="panel active" tabindex="0">
+        <span class="pnum">01</span>
+        <span class="p-vert" data-kz="Ашықтық">Прозрачность</span>
+        <div class="p-body"><h3 data-kz="Ашықтық">Прозрачность</h3><p data-kz="Қол қоюға дейін түсінікті шарттар">Условия, понятные до подписания, без мелкого шрифта.</p></div>
       </article>
-      <article class="value reveal">
-        <span class="num">02</span>
-        <h3 data-kz="Құрмет">Уважение</h3>
-        <p data-kz="Қысымсыз және мәжбүрлеусіз">Без давления и навязывания лишних продуктов.</p>
+      <article class="panel" tabindex="0">
+        <span class="pnum">02</span>
+        <span class="p-vert" data-kz="Құрмет">Уважение</span>
+        <div class="p-body"><h3 data-kz="Құрмет">Уважение</h3><p data-kz="Қысымсыз және мәжбүрлеусіз">Без давления и навязывания лишних продуктов.</p></div>
       </article>
-      <article class="value reveal">
-        <span class="num">03</span>
-        <h3 data-kz="Жауапкершілік">Ответственность</h3>
-        <p data-kz="Клиенттің тек тәуекелін емес, мүмкіндігін де бағалау">Оценка возможностей клиента, а не только его рисков.</p>
+      <article class="panel" tabindex="0">
+        <span class="pnum">03</span>
+        <span class="p-vert" data-kz="Жауапкершілік">Ответственность</span>
+        <div class="p-body"><h3 data-kz="Жауапкершілік">Ответственность</h3><p data-kz="Клиенттің тек тәуекелін емес, мүмкіндігін де бағалау">Оценка возможностей клиента, а не только его рисков.</p></div>
       </article>
-      <article class="value reveal">
-        <span class="num">04</span>
-        <h3 data-kz="Жақындық">Близость</h3>
-        <p data-kz="Алматыдағы команда, тірі қарым-қатынас">Команда в Алматы и живое общение, а не только чат-бот.</p>
+      <article class="panel" tabindex="0">
+        <span class="pnum">04</span>
+        <span class="p-vert" data-kz="Жақындық">Близость</span>
+        <div class="p-body"><h3 data-kz="Жақындық">Близость</h3><p data-kz="Алматыдағы команда, тірі қарым-қатынас">Команда в Алматы и живое общение, а не только чат-бот.</p></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="section process" id="process">
-  <div class="wrap">
-    <header class="section-head reveal">
-      <p class="eyebrow" data-kz="Процесс">Процесс</p>
+<!-- PROCESS : sticky split -->
+<section class="section" id="process">
+  <div class="wrap split">
+    <header class="head sticky reveal">
+      <p class="tag" data-kz="Процесс">Процесс</p>
       <h2 data-kz="Бәрі қалай жұмыс істейді">Как всё будет устроено</h2>
       <p class="muted" data-kz="Схема лицензия алынғаннан кейінгі жоспарланған жұмыс тәртібін көрсетеді. Қазіргі уақытта қызметтер көрсетілмейді.">Схема показывает планируемый порядок работы после получения лицензии. Сейчас услуги не оказываются.</p>
     </header>
-    <ol class="timeline">
-      <li class="step reveal">
-        <span class="step-n">1</span>
-        <h3 data-kz="Өтінім">Заявка</h3>
-        <p data-kz="Қысқа онлайн-сауалнама">Короткая онлайн-анкета без визита в офис.</p>
-      </li>
-      <li class="step reveal">
-        <span class="step-n">2</span>
-        <h3 data-kz="Қарау">Рассмотрение</h3>
-        <p data-kz="Деректер мен төлем қабілетін тексеру">Проверка данных и платёжеспособности по понятным критериям.</p>
-      </li>
-      <li class="step reveal">
-        <span class="step-n">3</span>
-        <h3 data-kz="Шешім">Решение</h3>
-        <p data-kz="Толық шарттары бар түсінікті жауап">Ясный ответ с полным описанием условий.</p>
-      </li>
-      <li class="step reveal">
-        <span class="step-n">4</span>
-        <h3 data-kz="Сүйемелдеу">Сопровождение</h3>
-        <p data-kz="Бүкіл мерзім бойы қолдау">Поддержка клиента на протяжении всего срока.</p>
-      </li>
+    <ol class="vsteps" id="vsteps">
+      <li class="vstep reveal"><span class="vn">1</span><div class="glass vcard"><h3 data-kz="Өтінім">Заявка</h3><p data-kz="Қысқа онлайн-сауалнама">Короткая онлайн-анкета без визита в офис.</p></div></li>
+      <li class="vstep reveal"><span class="vn">2</span><div class="glass vcard"><h3 data-kz="Қарау">Рассмотрение</h3><p data-kz="Деректер мен төлем қабілетін тексеру">Проверка данных и платёжеспособности по понятным критериям.</p></div></li>
+      <li class="vstep reveal"><span class="vn">3</span><div class="glass vcard"><h3 data-kz="Шешім">Решение</h3><p data-kz="Толық шарттары бар түсінікті жауап">Ясный ответ с полным описанием условий.</p></div></li>
+      <li class="vstep reveal"><span class="vn">4</span><div class="glass vcard"><h3 data-kz="Сүйемелдеу">Сопровождение</h3><p data-kz="Бүкіл мерзім бойы қолдау">Поддержка клиента на протяжении всего срока.</p></div></li>
     </ol>
   </div>
 </section>
 
 <!-- DIRECTIONS -->
-<section class="section directions">
+<section class="section">
   <div class="wrap">
-    <header class="section-head reveal">
-      <p class="eyebrow" data-kz="Даму жоспары">План развития</p>
+    <header class="head reveal">
+      <p class="tag" data-kz="Даму жоспары">План развития</p>
       <h2 data-kz="Жоспарланған бағыттар">Планируемые направления</h2>
     </header>
     <div class="dir-grid">
-      <article class="dir reveal">
+      <article class="card dir reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40V18l18-10 18 10v22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 40V26h12v14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
         <h3 data-kz="Шағын бизнес">Малый бизнес</h3>
         <p data-kz="Айналым қаражаты мен дамуға арналған микрозаймдар">Микрозаймы на пополнение оборотных средств и развитие.</p>
       </article>
-      <article class="dir reveal">
+      <article class="card dir reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 42c2-10 10-14 16-14s14 4 16 14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
         <h3 data-kz="Өзін-өзі жұмыспен қамтығандар және ЖК">Самозанятые и ИП</h3>
         <p data-kz="Тұрақсыз табысқа арналған икемді шешімдер">Гибкие решения для нерегулярного дохода.</p>
       </article>
-      <article class="dir reveal">
+      <article class="card dir reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h32" stroke="currentColor" stroke-width="2"/><path d="M14 30h8" stroke="currentColor" stroke-width="2"/></svg>
         <h3 data-kz="Жеке тұлғалар">Физические лица</h3>
         <p data-kz="Күнделікті қажеттіліктерге арналған шағын сомалар">Небольшие суммы на повседневные нужды.</p>
@@ -217,10 +214,10 @@
 </section>
 
 <!-- FAQ -->
-<section class="section faq" id="faq">
+<section class="section" id="faq">
   <div class="wrap faq-grid">
-    <header class="section-head reveal">
-      <p class="eyebrow" data-kz="Сұрақтар">Вопросы</p>
+    <header class="head reveal">
+      <p class="tag" data-kz="Сұрақтар">Вопросы</p>
       <h2 data-kz="Жиі қойылатын сұрақтар">Частые вопросы</h2>
     </header>
     <div class="faq-list reveal">
@@ -245,63 +242,54 @@
 </section>
 
 <!-- CONTACT -->
-<section class="section contact" id="contact">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <p class="eyebrow eyebrow-light" data-kz="Байланыс">Контакты</p>
-      <h2 data-kz="Жоба бойынша сұрақтарыңыз бар ма?">Есть вопросы по проекту?</h2>
-      <p class="lead-light" data-kz="Төмендегі форма — демонстрациялық. Байланысу үшін электрондық пошта мен телефонды пайдаланыңыз.">Форма ниже демонстрационная. Для связи используйте электронную почту или телефон.</p>
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="glow-card reveal">
+      <div class="contact-in">
+        <div>
+          <p class="tag" data-kz="Байланыс">Контакты</p>
+          <h2 data-kz="Жоба бойынша сұрақтарыңыз бар ма?">Есть вопросы по проекту?</h2>
+          <p class="sub" data-kz="Төмендегі форма — демонстрациялық. Байланысу үшін электрондық пошта мен телефонды пайдаланыңыз.">Форма ниже демонстрационная. Для связи используйте электронную почту или телефон.</p>
 
-      <dl class="requisites">
-        <div><dt data-kz="Атауы">Наименование</dt><dd data-kz="«ASYL Credit» микроқаржы ұйымы ЖШС">ТОО «Микрофинансовая организация ASYL Credit»</dd></div>
-        <div><dt data-kz="БСН">БИН</dt><dd>261240008641</dd></div>
-        <div><dt data-kz="Мекенжайы">Адрес</dt><dd data-kz="Қазақстан, Алматы қаласы, Медеу ауданы, Олимпийская көшесі, 3А үй, 050010">Казахстан, город Алматы, Медеуский район, улица Олимпийская, дом 3А, 050010</dd></div>
-        <div><dt data-kz="Басшы">Руководитель</dt><dd>Баймухаметов Дастан Серикказыевич</dd></div>
-        <div><dt data-kz="Құрылған жылы">Год основания</dt><dd>2026</dd></div>
-        <div><dt data-kz="Эл. пошта">Эл. почта</dt><dd><a href="mailto:asylcredit@gmail.com">asylcredit@gmail.com</a></dd></div>
-        <div><dt data-kz="Телефон">Телефон</dt><dd><a href="tel:+77025300795">+7 702 530 0795</a></dd></div>
-      </dl>
+          <dl class="requisites">
+            <div><dt data-kz="Атауы">Наименование</dt><dd data-kz="«ASYL Credit» микроқаржы ұйымы ЖШС">ТОО «Микрофинансовая организация ASYL Credit»</dd></div>
+            <div><dt data-kz="БСН">БИН</dt><dd>261240008641</dd></div>
+            <div><dt data-kz="Мекенжайы">Адрес</dt><dd data-kz="Қазақстан, Алматы қаласы, Медеу ауданы, Олимпийская көшесі, 3А үй, 050010">Казахстан, город Алматы, Медеуский район, улица Олимпийская, дом 3А, 050010</dd></div>
+            <div><dt data-kz="Басшы">Руководитель</dt><dd>Баймухаметов Дастан Серикказыевич</dd></div>
+            <div><dt data-kz="Құрылған жылы">Год основания</dt><dd>2026</dd></div>
+            <div><dt data-kz="Эл. пошта">Эл. почта</dt><dd><a href="mailto:asylcredit@gmail.com">asylcredit@gmail.com</a></dd></div>
+            <div><dt data-kz="Телефон">Телефон</dt><dd><a href="tel:+77025300795">+7 702 530 0795</a></dd></div>
+          </dl>
+        </div>
+
+        <form class="form" id="demo-form" novalidate>
+          <label><span data-kz="Аты">Имя</span><input type="text" name="name" autocomplete="off" placeholder="Айгерим" data-kz-ph="Айгерім"></label>
+          <label><span>Email</span><input type="email" name="email" autocomplete="off" placeholder="name@example.com"></label>
+          <label><span data-kz="Хабарлама">Сообщение</span><textarea name="msg" rows="4" placeholder="Ваш вопрос" data-kz-ph="Сұрағыңыз"></textarea></label>
+          <button class="btn btn-gold" type="submit" data-kz="Жіберу (демо)">Отправить (демо)</button>
+          <p class="form-note" id="form-note" data-kz="Демонстрациялық форма: деректер жіберілмейді және сақталмайды.">Демонстрационная форма: данные не отправляются и не сохраняются.</p>
+        </form>
+      </div>
     </div>
-
-    <form class="form reveal" id="demo-form" novalidate>
-      <label>
-        <span data-kz="Аты">Имя</span>
-        <input type="text" name="name" autocomplete="off" placeholder="Айгерим" data-kz-ph="Айгерім">
-      </label>
-      <label>
-        <span>Email</span>
-        <input type="email" name="email" autocomplete="off" placeholder="name@example.com">
-      </label>
-      <label>
-        <span data-kz="Хабарлама">Сообщение</span>
-        <textarea name="msg" rows="4" placeholder="Ваш вопрос" data-kz-ph="Сұрағыңыз"></textarea>
-      </label>
-      <button class="btn btn-gold" type="submit" data-kz="Жіберу (демо)">Отправить (демо)</button>
-      <p class="form-note" id="form-note" data-kz="Демонстрациялық форма: деректер жіберілмейді және сақталмайды.">Демонстрационная форма: данные не отправляются и не сохраняются.</p>
-    </form>
   </div>
 </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="pattern-band pattern-band--footer" aria-hidden="true"></div>
-  <div class="wrap footer-row">
-    <div>
-      <a class="brand brand--light" href="#top">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#C8963E"/><path d="M20 7 33 20 20 33 7 20Z" fill="none" stroke="#0E2A5C" stroke-width="1.6"/><path d="M20 13 27 20 20 27 13 20Z" fill="#0E2A5C"/></svg>
-        <span class="brand-text">ASYL <em>Credit</em></span>
-      </a>
-      <p class="foot-legal" data-kz="© 2026 «ASYL Credit» микроқаржы ұйымы ЖШС. БСН 261240008641. Демонстрациялық жоба: қаржылық қызметтер көрсетілмейді, лицензия алынбаған.">© 2026 ТОО «Микрофинансовая организация ASYL Credit». БИН 261240008641. Демонстрационный проект: финансовые услуги не оказываются, лицензия не получена.</p>
+<footer class="footer">
+  <div class="wrap">
+    <div class="giant" aria-hidden="true">ASYL</div>
+    <div class="foot-row">
+      <p data-kz="© 2026 «ASYL Credit» микроқаржы ұйымы ЖШС. БСН 261240008641. Демонстрациялық жоба: қаржылық қызметтер көрсетілмейді, лицензия алынбаған.">© 2026 ТОО «Микрофинансовая организация ASYL Credit». БИН 261240008641. Демонстрационный проект: финансовые услуги не оказываются, лицензия не получена.</p>
+      <nav class="foot-nav" aria-label="Нижняя навигация">
+        <a href="#name" data-kz="Атау">Имя</a>
+        <a href="#values" data-kz="Құндылықтар">Ценности</a>
+        <a href="#process" data-kz="Процесс">Процесс</a>
+        <a href="#faq" data-kz="Сұрақтар">Вопросы</a>
+        <a href="#contact" data-kz="Байланыс">Контакты</a>
+        <a href="#top" data-kz="Жоғарыға ↑">Наверх ↑</a>
+      </nav>
     </div>
-    <nav class="foot-nav" aria-label="Нижняя навигация">
-      <a href="#name" data-kz="Атау">Имя</a>
-      <a href="#values" data-kz="Құндылықтар">Ценности</a>
-      <a href="#process" data-kz="Процесс">Процесс</a>
-      <a href="#faq" data-kz="Сұрақтар">Вопросы</a>
-      <a href="#contact" data-kz="Байланыс">Контакты</a>
-      <a href="#top" data-kz="Жоғарыға ↑">Наверх ↑</a>
-    </nav>
   </div>
 </footer>
 
